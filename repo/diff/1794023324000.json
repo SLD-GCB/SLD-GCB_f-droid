@@ -1,11 +1,11 @@
 {
   "repo": {
-    "timestamp": 1795925390000
+    "timestamp": 1795925660000
   },
   "packages": {
     "com.horseui.horsebox": {
       "metadata": {
-        "lastUpdated": 1795925328000
+        "lastUpdated": 1795925600000
       },
       "versions": {
         "a3f94e04eafb174ac46ec6aab1937c90665d04bfccc6d1cf4b028797f247f595": {
@@ -71,10 +71,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "ccf4c77633518c1a04cc9e5779e07b3bf37e1c5f1b9ee5a23a554508a45d5f54": {
           "added": 1794820080000,
@@ -139,10 +136,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "58c2b8687ce0a36dc27d0fe26aafe2933bed6ae0b230f83982a0e22eb29ac034": {
           "added": 1794817592000,
@@ -207,10 +201,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "770fe7a2830eac33202b6549211cb093081c4d610fe9e03f7ae94f0a70bf0fd2": {
           "added": 1794298079000,
@@ -266,10 +257,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "562c743d7caf7a44fbbbec2ae8c4c61db3e63bfdaff1d82d3942e7139477a472": {
           "added": 1795923478000,

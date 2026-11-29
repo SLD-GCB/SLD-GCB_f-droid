@@ -14,7 +14,7 @@
       }
     },
     "address": "https://SLD-GCB.github.io/SLD-GCB_f-droid/repo",
-    "timestamp": 1795925390000,
+    "timestamp": 1795925660000,
     "categories": {
       "Connectivity": {
         "name": {
@@ -233,7 +233,7 @@
           "Connectivity"
         ],
         "issueTracker": "https://github.com/SLD-GCB/HorseBox/issues",
-        "lastUpdated": 1795925328000,
+        "lastUpdated": 1795925600000,
         "license": "AGPL-3.0-only",
         "sourceCode": "https://github.com/SLD-GCB/HorseBox",
         "webSite": "https://github.com/SLD-GCB/HorseBox",
@@ -314,10 +314,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "ccf4c77633518c1a04cc9e5779e07b3bf37e1c5f1b9ee5a23a554508a45d5f54": {
           "added": 1794820080000,
@@ -382,10 +379,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "58c2b8687ce0a36dc27d0fe26aafe2933bed6ae0b230f83982a0e22eb29ac034": {
           "added": 1794817592000,
@@ -450,10 +444,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "770fe7a2830eac33202b6549211cb093081c4d610fe9e03f7ae94f0a70bf0fd2": {
           "added": 1794298079000,
@@ -509,10 +500,7 @@
                 "name": "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
               }
             ]
-          },
-          "releaseChannels": [
-            "Beta"
-          ]
+          }
         },
         "767939dffd4fa20950042130948306cbb0b598c28f52500fe00ef33ef5d5da3d": {
           "added": 1794023251000,
