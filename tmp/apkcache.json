@@ -1,8 +1,8 @@
 {
   "METADATA_VERSION": 20002,
   "allow_disabled_algorithms": false,
-  "com.horseui.horsebox_51000.apk": {
-    "hash": "559d100a83e78c08d7c31e7feabcea8a41a36de7d7bdca73998e10c72f7b9b38",
+  "com.horseui.horsebox_51100.apk": {
+    "hash": "4b5bd2d4f9ddc9ca1d46cb3809032283cbdd3c52088bdea6863008d8338cae71",
     "hashType": "sha256",
     "uses-permission": [
       [
@@ -68,9 +68,9 @@
     "icons": {},
     "antiFeatures": {},
     "packageName": "com.horseui.horsebox",
-    "versionCode": 51000,
+    "versionCode": 51100,
     "name": "HorseBox",
-    "versionName": "10.89",
+    "versionName": "10.90",
     "minSdkVersion": 24,
     "targetSdkVersion": 36,
     "nativecode": [
@@ -78,9 +78,9 @@
     ],
     "sig": "e020df532705524d9752034d555a498c",
     "signer": "2c051364edd9d895eddbe6f05cf29c9285b150a091d39ec1bd69d13a94993587",
-    "size": 45887614,
-    "apkName": "com.horseui.horsebox_51000.apk",
-    "added": 1796033316.569159
+    "size": 45888306,
+    "apkName": "com.horseui.horsebox_51100.apk",
+    "added": 1796035203.35214
   },
   "com.dasinong_46.apk": {
     "hash": "a9773a4c87c6ede7fd8a004e53e0c86347035659165ae7876fb48023d7a1c1d1",
@@ -622,7 +622,7 @@
     "signer": "2c051364edd9d895eddbe6f05cf29c9285b150a091d39ec1bd69d13a94993587",
     "size": 85771487,
     "apkName": "com.horseui.horsebox_2090.apk",
-    "added": 1796033349.069471
+    "added": 1796035238.056701
   },
   "com.horseui.horsebox_2090_e020df5.apk": {
     "hash": "b4709a704c33e76e545163817aedf7f0b132c53ddb4d2ea4295d17743c2c5ac1",
@@ -1590,6 +1590,87 @@
     "apkName": "com.horseui.horsebox_5100.apk",
     "added": 1792552251.0
   },
+  "com.horseui.horsebox_51000.apk": {
+    "hash": "559d100a83e78c08d7c31e7feabcea8a41a36de7d7bdca73998e10c72f7b9b38",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.INTERNET",
+        null
+      ],
+      [
+        "android.permission.CAMERA",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+        null
+      ],
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.USE_BIOMETRIC",
+        null
+      ],
+      [
+        "android.permission.USE_FINGERPRINT",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+        null
+      ],
+      [
+        "android.permission.QUERY_ALL_PACKAGES",
+        null
+      ],
+      [
+        "android.permission.VIBRATE",
+        null
+      ],
+      [
+        "android.permission.WRITE_SETTINGS",
+        null
+      ],
+      [
+        "com.horseui.horsebox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.horseui.horsebox",
+    "versionCode": 51000,
+    "name": "HorseBox",
+    "versionName": "10.89",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 36,
+    "nativecode": [
+      "arm64-v8a"
+    ],
+    "sig": "e020df532705524d9752034d555a498c",
+    "signer": "2c051364edd9d895eddbe6f05cf29c9285b150a091d39ec1bd69d13a94993587",
+    "size": 45887614,
+    "apkName": "com.horseui.horsebox_51000.apk",
+    "added": 1796033316.0
+  },
   "com.horseui.horsebox_5110.apk": {
     "hash": "7aff755686e2b3cd606480e68843c6beed2d965b4f20069272cbb7e5e9dc8012",
     "hashType": "sha256",
@@ -2117,7 +2198,7 @@
     "signer": "2c051364edd9d895eddbe6f05cf29c9285b150a091d39ec1bd69d13a94993587",
     "size": 84194797,
     "apkName": "com.horseui.horsebox_9680.apk",
-    "added": 1796033353.66153
+    "added": 1796035244.28181
   },
   "com.horseui.horsebox_9680_e020df5.apk": {
     "hash": "2b47adb11f0fd715dbe7193114261c9cb350327c51c2378651294dee1e5cf605",
