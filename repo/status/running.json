@@ -12,13 +12,12 @@
     "--clean"
   ],
   "disabled": [],
-  "endTimestamp": 1795964496404,
+  "endTimestamp": 1796008283731,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "ac47b09135b79f50a4e576df3fc7f5830d410820",
+    "commitId": "83c02b8f4d45cdd842084af6f6edd753876b1746",
     "isDirty": true,
     "modifiedFiles": [
-      "repo/diff/1792904354000.json",
       "repo/diff/1792905382000.json",
       "repo/diff/1792905606000.json",
       "repo/diff/1792944309000.json",
@@ -28,6 +27,7 @@
       "repo/diff/1794820164000.json",
       "repo/diff/1795923561000.json",
       "repo/diff/1795925390000.json",
+      "repo/diff/1795925660000.json",
       "repo/entry.jar",
       "repo/entry.json",
       "repo/index-v1.jar",
@@ -37,12 +37,12 @@
       "repo/index.xml",
       "repo/status/running.json",
       "tmp/apkcache.json",
-      "tmp/repo_1792904354000.json"
+      "tmp/repo_1792905382000.json"
     ],
     "untrackedFiles": [
-      "repo/com.horseui.horsebox_50600.apk",
-      "repo/diff/1795925660000.json",
-      "tmp/repo_1795964494000.json"
+      "repo/com.horseui.horsebox_50800.apk",
+      "repo/diff/1795964494000.json",
+      "tmp/repo_1796008281000.json"
     ]
   },
   "jarsigner": "/usr/local/openjdk-25/bin/jarsigner",
@@ -64,6 +64,6 @@
     "com.horseui.horsebox",
     "com.taowu"
   ],
-  "startTimestamp": 1795964470000,
+  "startTimestamp": 1796008254000,
   "subcommand": "update"
 }
